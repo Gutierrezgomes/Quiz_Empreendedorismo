@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulado ConectaTech — Gestão 360°</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1>Simulado ConectaTech — Gestão 360°</h1>
+      <p>Revisão de Empreendedorismo • Estudo de Caso e Plano de Negócios (70 Questões)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="setup-screen" class="card">
+      <h2>Configurar Simulado</h2>
+      <p class="subtitle">Escolha todos os pilares para o simulado completo ou filtre por um conteúdo específico da prova.</p>
+
+      <div class="form-group">
+        <label for="pillar-filter">Pilar / Módulo de Estudo</label>
+        <select id="pillar-filter">
+          <option value="all">Todos os Pilares (70 questões)</option>
+          <option value="diagnostico">1. Diagnóstico e Caso ConectaTech (10 questões)</option>
+          <option value="estrategia">2. Pilar Estratégia (12 questões)</option>
+          <option value="pessoas">3. Pilar Pessoas e Cultura (12 questões)</option>
+          <option value="crescimento">4. Pilar Crescimento e Eficiência (12 questões)</option>
+          <option value="execucao">5. Pilar Execução (10 questões)</option>
+          <option value="financas">6. Pilar Finanças e Consolidação (14 questões)</option>
+        </select>
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="shuffle-toggle">
+        <span>Embaralhar ordem das questões</span>
+      </label>
+
+      <button id="start-btn" class="btn btn-primary btn-block">Iniciar Simulado</button>
+    </section>
+
+    <section id="quiz-screen" class="card hidden">
+      <div class="quiz-meta">
+        <span id="question-counter" class="counter">Questão 1 de 70</span>
+        <span id="pillar-badge" class="badge">Diagnóstico</span>
+        <span id="score-live" class="score-pill">Acertos: 0</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <h2 id="question-text" class="question-title"></h2>
+
+      <div id="options-container" class="options-list"></div>
+
+      <div id="feedback-box" class="feedback-box hidden">
+        <strong id="feedback-title"></strong>
+        <p id="feedback-rationale"></p>
+      </div>
+
+      <div class="nav-actions">
+        <button id="prev-btn" class="btn btn-secondary">Anterior</button>
+        <button id="finish-btn" class="btn btn-ghost">Encerrar Agora</button>
+        <button id="next-btn" class="btn btn-primary" disabled>Próxima</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="card hidden">
+      <h2>Resultado do Simulado</h2>
+      <div class="score-summary">
+        <div id="final-score" class="final-score">0%</div>
+        <p id="final-detail" class="final-detail"></p>
+        <p id="final-message" class="final-message"></p>
+      </div>
+
+      <h3>Desempenho por Pilar</h3>
+      <div id="pillar-breakdown" class="breakdown-list"></div>
+
+      <div class="result-actions">
+        <button id="review-missed-btn" class="btn btn-secondary hidden">Refazer Apenas as Erradas</button>
+        <button id="restart-btn" class="btn btn-primary">Voltar ao Início</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
