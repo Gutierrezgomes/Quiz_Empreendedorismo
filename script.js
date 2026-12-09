@@ -5,10 +5,10 @@ const QUESTIONS = [
     pillarLabel: "1. Diagnóstico e Caso ConectaTech",
     question: "Qual departamento da ConectaTech concentra a maior parcela dos 100 colaboradores e é apontado pela equipe de Estratégia como o principal gargalo de atrasos?",
     options: [
-      "Atendimento e Suporte (20%)",
-      "Tecnologia e Desenvolvimento (35%)",
-      "Comercial e Marketing (15%)",
-      "Gestão e Recursos Humanos (15%)"
+      "Atendimento e Suporte ",
+      "Tecnologia e Desenvolvimento ",
+      "Comercial e Marketing ",
+      "Gestão e Recursos Humanos "
     ],
     answer: 1,
     rationale: "Tecnologia e Desenvolvimento concentra 35 colaboradores (35% do quadro) e é o gargalo de onde saem os atrasos nos projetos."
